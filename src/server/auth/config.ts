@@ -53,6 +53,7 @@ prismaAdapter.createUser = (data: MyUser) => {
 export const authConfig = {
     providers: [
         DiscordProvider({
+            issuer: "https://discord.com",
             authorization: "https://discord.com/oauth2/authorize?scope=identify+guilds",
             profile: (profile: DiscordProfile) => {
                 return {
